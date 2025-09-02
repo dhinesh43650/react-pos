@@ -11,7 +11,7 @@ export default function MenuPage() {
 
   // Fetch menu items
   useEffect(() => {
-    fetch("http://127.0.0.1:8000/api/products")
+    fetch("http://54.162.232.122:8000/api/products")
       .then((res) => res.json())
       .then((data) => setMenu(data))
       .catch((err) => console.error("Error fetching menu:", err));

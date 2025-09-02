@@ -7,7 +7,7 @@ export default function OrderPage() {
   const [orders, setOrders] = useState([]);
 
   useEffect(() => {
-    fetch(`http://127.0.0.1:8000/api/orders?table_id=${tableId}`)
+    fetch(`http://54.162.232.122:8000/api/orders?table_id=${tableId}`)
       .then((res) => res.json())
       .then((data) => setOrders(data));
   }, [tableId]);
