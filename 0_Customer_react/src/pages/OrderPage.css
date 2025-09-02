@@ -1,0 +1,115 @@
+/* ====== Page Layout ====== */
+.order-page-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: 'Poppins', sans-serif;
+  background: #e0e5ec;
+  color: #333;
+}
+
+/* Heading */
+.order-page-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+/* No orders text */
+.order-page-container p.no-orders {
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+}
+
+/* Orders Grid */
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Each Order Card */
+.order-card {
+  background: #e0e5ec;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 6px 6px 12px #babecc, -6px -6px 12px #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 4px 4px 10px #babecc, -4px -4px 10px #ffffff;
+}
+
+/* Order header */
+.order-card p.order-header {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.order-card span.status {
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 14px;
+  box-shadow: inset 2px 2px 5px #babecc, inset -2px -2px 5px #ffffff;
+}
+
+.order-card span.status.pending {
+  color: #ff6f61;
+}
+
+.order-card span.status.completed {
+  color: #28a745;
+}
+
+/* Order items list */
+.order-card ul.items-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+.order-card ul.items-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #d1d9e6;
+  font-weight: 500;
+}
+
+/* Total */
+.order-card p.total {
+  font-weight: 600;
+  font-size: 16px;
+  text-align: right;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .orders-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+  }
+
+  .order-card {
+    padding: 16px;
+  }
+
+  .order-card p.order-header {
+    font-size: 16px;
+  }
+
+  .order-card p.total {
+    font-size: 15px;
+  }
+
+  .order-card span.status {
+    font-size: 12px;
+    padding: 2px 6px;
+  }
+}

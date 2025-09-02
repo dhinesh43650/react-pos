@@ -1,0 +1,90 @@
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+/* Neumorphic Card */
+.product-card {
+  background: #e0e5ec;
+  border-radius: 20px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 10px 10px 20px #babecc, -10px -10px 20px #ffffff;
+}
+
+.product-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* Actions */
+.product-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.edit-btn, .delete-btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 6px 6px 12px #babecc, -6px -6px 12px #ffffff;
+  transition: all 0.2s ease;
+}
+
+.edit-btn {
+  color: #6a11cb;
+  background: #e0e5ec;
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+}
+
+.delete-btn {
+  color: #ff6f61;
+  background: #e0e5ec;
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .product-list {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .product-list {
+    grid-template-columns: 1fr;
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+
+  .edit-btn, .delete-btn {
+    margin: 5px 0;
+  }
+}

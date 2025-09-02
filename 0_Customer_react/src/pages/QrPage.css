@@ -1,0 +1,106 @@
+/* ====== QR Page Container ====== */
+.qr-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #e0e5ec; /* soft neumorphic background */
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  box-shadow: 6px 6px 12px #babecc, -6px -6px 12px #ffffff; /* neumorphic */
+}
+
+/* Heading */
+.qr-container h2 {
+  font-size: 28px;
+  margin-bottom: 2rem;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Grid layout for QR cards */
+.qr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+/* Each QR card */
+.qr-card {
+  background: #e0e5ec; /* neumorphic card background */
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 6px 6px 12px #babecc, -6px -6px 12px #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 220px;
+  text-align: center;
+}
+
+.qr-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 4px 4px 10px #babecc, -4px -4px 10px #ffffff;
+}
+
+/* Table label */
+.qr-card p {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+/* QR Link/Button */
+.qr-card a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 8px 18px;
+  background: #e0e5ec;
+  color: #333;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 500;
+  box-shadow: 3px 3px 6px #babecc, -3px -3px 6px #ffffff;
+  transition: all 0.2s;
+}
+
+.qr-card a:hover {
+  transform: scale(1.05);
+  box-shadow: inset 2px 2px 5px #babecc, inset -2px -2px 5px #ffffff;
+}
+
+/* QR Code */
+.qr-card canvas {
+  margin: 0 auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 4px 4px 8px #babecc, -4px -4px 8px #ffffff;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .qr-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .qr-card {
+    width: 160px;
+    padding: 1rem;
+  }
+
+  .qr-card p {
+    font-size: 14px;
+  }
+
+  .qr-card a {
+    font-size: 13px;
+    padding: 6px 14px;
+  }
+
+  .qr-card canvas {
+    width: 120px !important;
+    height: 120px !important;
+  }
+}

@@ -1,0 +1,34 @@
+.app-container {
+  padding: 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Dashboard heading */
+.dashboard-title {
+  background: #e0e5ec; /* soft neumorphic background */
+  color: #333;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+  margin-bottom: 30px;
+}
+
+/* Wrap ProductForm + ProductList together for consistent spacing */
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Responsive adjustments */
+@media (min-width: 992px) {
+  .dashboard-content {
+    flex-direction: row; /* side by side on desktop */
+    align-items: flex-start;
+  }
+}

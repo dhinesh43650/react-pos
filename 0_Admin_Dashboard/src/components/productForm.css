@@ -1,0 +1,132 @@
+/* Dashboard content wrapper - full width boxes */
+.dashboard-content {
+  max-width: 1200px;  /* match navbar width */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  gap: 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---- Product Form Section ---- */
+.form-section {
+  width: 100%;  /* full width */
+  background: #e0e5ec; /* neumorphic */
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-section h2 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Form inputs */
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-section input[type="text"],
+.form-section input[type="number"],
+.form-section input[type="file"] {
+  padding: 12px 15px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background: #e0e5ec;
+  box-shadow: inset 6px 6px 10px #babecc, inset -6px -6px 10px #ffffff;
+  transition: all 0.2s ease;
+}
+
+.form-section input:focus {
+  box-shadow: inset 4px 4px 6px #babecc, inset -4px -4px 6px #ffffff;
+}
+
+/* ---- Neumorphic Buttons ---- */
+.form-section button,
+.form-section .orders-btn,
+.form-section .cancel-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: #e0e5ec;
+  color: #333;
+  box-shadow: 6px 6px 12px #babecc, -6px -6px 12px #ffffff;
+  transition: all 0.2s ease;
+}
+
+.form-section button:hover,
+.form-section .orders-btn:hover,
+.form-section .cancel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+}
+
+.form-section button:active,
+.form-section .orders-btn:active,
+.form-section .cancel-btn:active {
+  transform: translateY(1px);
+  box-shadow: inset 4px 4px 8px #babecc, inset -4px -4px 8px #ffffff;
+}
+
+/* Button color text */
+.add-btn { color: #6a11cb; font-weight: 600; }
+.cancel-btn { color: #ff6f61; font-weight: 600; }
+.orders-btn { color: #28a745; font-weight: 600; margin-top: 1rem; }
+
+/* ---- Orders Table Section ---- */
+.orders-section {
+  width: 100%;  /* full width */
+  background: #e0e5ec;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+}
+
+.orders-section h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #dcdcdc;
+}
+
+th {
+  font-weight: 600;
+  background: #e0e5ec;
+  box-shadow: inset 2px 2px 4px #babecc, inset -2px -2px 4px #ffffff;
+}
+
+/* Responsive for mobile */
+@media (max-width: 992px) {
+  .dashboard-content {
+    flex-direction: column;
+    gap: 2rem;
+  }
+}

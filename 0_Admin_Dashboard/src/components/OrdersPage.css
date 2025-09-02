@@ -1,0 +1,88 @@
+.orders-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  font-family: 'Poppins', sans-serif;
+  padding: 0 1rem;
+}
+
+.orders-container h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+/* Orders list container */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Neumorphic order card */
+.order-card {
+  background: #e0e5ec;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+  transition: all 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 10px 10px 20px #babecc, -10px -10px 20px #ffffff;
+}
+
+/* Status Row */
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0.5rem 0;
+}
+
+.status-label {
+  font-weight: bold;
+  color: #333;
+}
+
+.status {
+  font-weight: bold;
+  text-transform: capitalize;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+/* Status colors */
+.status.pending { background: #fff3cd; color: #856404; }
+.status.preparing { background: #cce5ff; color: #004085; }
+.status.served { background: #d4edda; color: #155724; }
+.status.completed { background: #c3e6cb; color: #155724; }
+.status.cancelled { background: #f8d7da; color: #721c24; }
+
+/* Orders list items */
+.order-card ul {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.order-card li {
+  margin-bottom: 5px;
+}
+
+/* Total */
+.order-card strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .orders-list {
+    gap: 15px;
+  }
+}
