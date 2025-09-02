@@ -1,7 +1,9 @@
 import React from "react";
 import { QRCodeCanvas } from "qrcode.react";
 import { Link } from "react-router-dom";
-import "./QrPage.css"; // ✅ import styles
+import "./QrPage.css";
+
+const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL;
 
 export default function QrPage() {
   const tables = [1, 2, 3, 4, 5, 6];
@@ -13,7 +15,7 @@ export default function QrPage() {
         {tables.map((id) => (
           <div key={id} className="qr-card">
             <p>Table {id}</p>
-            <QRCodeCanvas value={`http://localhost:5173/menu/${id}`} size={150} />
+            <QRCodeCanvas value={`${FRONTEND_URL}/menu/${id}`} size={150} />
             <br />
             <Link to={`/menu/${id}`}>Go to Menu</Link>
           </div>
